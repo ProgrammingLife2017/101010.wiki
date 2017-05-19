@@ -1,5 +1,3 @@
-# Product Vision
-
 #### Last update: 19-05-2017
  
 ## Table of contents
