@@ -4,20 +4,20 @@ Last updated: 18-05-2017
  
 ## Contents
 
-* [[Introduction|Introduction]]
+* [Introduction](#introduction)
 
-* [[Target Customer|Target Customer]]
+* [Target Customer](#target-customer)
 
-* [[Customer Needs|Customer Needs]]
+* [Customer Needs](#customer-needs)
 
-* [[Comparison to other products|Comparison to other products]]
+* [Comparison to other products](#comparison-to-other-products)
 
-* [[Timeframe and Budget|Timeframe and Budget]]
+* [Timeframe and Budget](#timeframe-and-budget)
 
-* [[Glossary|Glossary]]
+* [Glossary](#glossary)
 
-* [[References|References]]
- 
+* [References](#references)
+
 ## Introduction
 
 To help with research on DNA, there are certain tools which can display graphs represent DNA. Currently, there are not enough tools yet to efficiently work with genomes. Genomes contain a lot of information, which makes it easy to miss important details when studying a genome. Especially when comparing multiple different genomes, it may be difficult to keep track of those, let alone retrieve useful information from these genomes.
