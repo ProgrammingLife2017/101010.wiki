@@ -1,8 +1,8 @@
 # Product Vision
 
-Last updated: 18-05-2017
+#### Last update: 19-05-2017
  
-## Contents
+## Table of contents
 
 * [Introduction](#introduction)
 
